@@ -1,4 +1,4 @@
-# rat_quikc_lang
+# rat_quick_lang
 
 基于 rat_embed_lang 的多语言包装器，提供简洁的API和自动文件加载功能。
 
@@ -38,7 +38,7 @@ lang/
 ```toml
 [dependencies]
 rat_embed_lang = "0.1.1"
-rat_quikc_lang = "0.1.1"
+rat_quick_lang = "0.1.1"
 ```
 
 ## 核心 API

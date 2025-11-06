@@ -1,5 +1,5 @@
 // 完整使用示例
-use rat_quikc_lang::*;
+use rat_quick_lang::*;
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     // 准备示例语言文件

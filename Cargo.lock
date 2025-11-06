@@ -55,7 +55,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2f559b2b68dc94d311f7c40b89c93391018e860dc0158f2ba9c8ded28cdeb1da"
 
 [[package]]
-name = "rat_quikc_lang"
+name = "rat_quick_lang"
 version = "0.1.1"
 dependencies = [
  "rat_embed_lang",

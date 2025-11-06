@@ -1,4 +1,4 @@
-/// rat_quikc_lang - 基于rat_embed_lang的多语言包装器
+/// rat_quick_lang - 基于rat_embed_lang的多语言包装器
 ///
 /// 提供简洁的API和自动文件加载功能
 pub mod error;
